@@ -1,0 +1,509 @@
+{
+  "title": "Guitarra — Curso Interativo",
+  "modules": [
+    {
+      "id": "mod-0",
+      "title": "Primeiros Passos",
+      "description": "Conheça sua guitarra antes de tocar o primeiro acorde.",
+      "icon": "👋",
+      "lessons": [
+        {
+          "id": "lesson-0-1",
+          "title": "Partes da Guitarra",
+          "description": "Conheça cada parte do instrumento.",
+          "exercises": [
+            {
+              "id": "ex-0-1-1",
+              "type": "tutorial",
+              "chords": [],
+              "repetitions": 0,
+              "minAccuracy": 0,
+              "tutorialSteps": [
+                {
+                  "title": "Corpo",
+                  "content": "O corpo é a parte grande e oca da guitarra. É onde o som é amplificado. A boca (buraco redondo) fica no centro do corpo.",
+                  "illustration": "body"
+                },
+                {
+                  "title": "Braço e Trastes",
+                  "content": "O braço é a parte longa. Os trastes são as barras de metal que dividem o braço em casas. Quando falamos 'casa 2', é o espaço entre o 1º e o 2º traste.",
+                  "illustration": "neck"
+                },
+                {
+                  "title": "Cordas",
+                  "content": "A guitarra tem 6 cordas. A mais grossa (em cima quando você segura) é a 6ª corda. A mais fina (embaixo) é a 1ª corda.",
+                  "illustration": "strings"
+                },
+                {
+                  "title": "Tarraxas",
+                  "content": "As tarraxas ficam na ponta do braço (mão). Servem para afinar cada corda — apertar ou afrouxar muda a nota.",
+                  "illustration": "tuners"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-0-2",
+          "title": "Como Segurar",
+          "description": "Postura correta para tocar sentado.",
+          "exercises": [
+            {
+              "id": "ex-0-2-1",
+              "type": "tutorial",
+              "chords": [],
+              "repetitions": 0,
+              "minAccuracy": 0,
+              "tutorialSteps": [
+                {
+                  "title": "Posição Sentado",
+                  "content": "Sente-se reto em uma cadeira. Apoie o corpo da guitarra na sua perna direita (se for destro). O braço deve apontar para a esquerda.",
+                  "illustration": "sitting"
+                },
+                {
+                  "title": "Mão Esquerda",
+                  "content": "O polegar fica atrás do braço, no meio. Os outros dedos ficam curvados, prontos para pressionar as cordas pela frente. Use as pontas dos dedos, não a parte achatada.",
+                  "illustration": "left_hand"
+                },
+                {
+                  "title": "Mão Direita",
+                  "content": "A mão direita fica sobre a boca da guitarra. Para começar, use o polegar para tocar as cordas de cima para baixo, passando por todas elas.",
+                  "illustration": "right_hand"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-0-3",
+          "title": "Nomes das Cordas",
+          "description": "E A D G B e — decore os nomes de cada corda.",
+          "exercises": [
+            {
+              "id": "ex-0-3-1",
+              "type": "tutorial",
+              "chords": [],
+              "repetitions": 0,
+              "minAccuracy": 0,
+              "tutorialSteps": [
+                {
+                  "title": "As 6 Cordas",
+                  "content": "Da mais grossa para a mais fina:\n\n6ª = Mi grave (E)\n5ª = Lá (A)\n4ª = Ré (D)\n3ª = Sol (G)\n2ª = Si (B)\n1ª = Mi agudo (e)\n\nDica para decorar: Eduardo Aprendeu Duas Guitarras Bem Estranhas",
+                  "illustration": "string_names"
+                },
+                {
+                  "title": "Grossa vs Fina",
+                  "content": "A 6ª corda (E grave) é a mais grossa e fica em cima quando você olha para baixo segurando a guitarra. A 1ª corda (e agudo) é a mais fina e fica embaixo. Parece invertido, mas você acostuma rápido!",
+                  "illustration": "thick_thin"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-0-4",
+          "title": "Numeração dos Dedos",
+          "description": "Indicador = 1, Médio = 2, Anelar = 3, Mindinho = 4.",
+          "exercises": [
+            {
+              "id": "ex-0-4-1",
+              "type": "tutorial",
+              "chords": [],
+              "repetitions": 0,
+              "minAccuracy": 0,
+              "tutorialSteps": [
+                {
+                  "title": "Seus Dedos Têm Números",
+                  "content": "Na guitarra, cada dedo da mão esquerda tem um número:\n\n1 = Indicador (dedo de apontar)\n2 = Médio\n3 = Anelar\n4 = Mindinho\n\nO polegar NÃO tem número — ele fica atrás do braço dando apoio.",
+                  "illustration": "finger_numbers"
+                },
+                {
+                  "title": "Pontas dos Dedos",
+                  "content": "Sempre pressione as cordas com a PONTA do dedo, bem curvado. Se você usar a parte achatada, vai abafar as cordas vizinhas sem querer. Mantenha as unhas curtas!",
+                  "illustration": "fingertips"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-0-5",
+          "title": "Como Ler um Diagrama",
+          "description": "Entenda o que significam os símbolos do diagrama de acordes.",
+          "exercises": [
+            {
+              "id": "ex-0-5-1",
+              "type": "tutorial",
+              "chords": [],
+              "repetitions": 0,
+              "minAccuracy": 0,
+              "tutorialSteps": [
+                {
+                  "title": "O Diagrama de Acordes",
+                  "content": "O diagrama mostra o braço da guitarra de frente. As linhas verticais são as cordas (E A D G B e da esquerda para a direita). As linhas horizontais são os trastes.",
+                  "illustration": "diagram_overview"
+                },
+                {
+                  "title": "Círculos = Dedos",
+                  "content": "Os círculos coloridos mostram onde colocar cada dedo. O número dentro do círculo é qual dedo usar (1=indicador, 2=médio, 3=anelar). A cor ajuda a distinguir.",
+                  "illustration": "diagram_dots"
+                },
+                {
+                  "title": "X e O",
+                  "content": "X = NÃO toque essa corda (abafar ou pular)\nO = Toque essa corda solta (sem apertar nenhuma casa)\n\nPor exemplo, no acorde de Em, todas as cordas têm O ou um dedo — você toca todas!",
+                  "illustration": "diagram_xo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-0-6",
+          "title": "Primeiro Toque",
+          "description": "Use o microfone pela primeira vez — toque cada corda solta.",
+          "exercises": [
+            {
+              "id": "ex-0-6-1",
+              "type": "single_chord",
+              "chords": ["Em"],
+              "repetitions": 3,
+              "minAccuracy": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod-1",
+      "title": "Fundamentos de Acordes",
+      "description": "Aprenda os 5 acordes essenciais, do mais fácil ao mais difícil.",
+      "icon": "🎵",
+      "lessons": [
+        {
+          "id": "lesson-1-1",
+          "title": "Acorde Em",
+          "description": "O acorde mais fácil — só 2 dedos, todas as cordas soam.",
+          "exercises": [
+            {
+              "id": "ex-1-1-1",
+              "type": "single_chord",
+              "chords": ["Em"],
+              "repetitions": 10,
+              "minAccuracy": 0.5
+            }
+          ]
+        },
+        {
+          "id": "lesson-1-2",
+          "title": "Acorde Am",
+          "description": "3 dedos lado a lado — um padrão simples de decorar.",
+          "exercises": [
+            {
+              "id": "ex-1-2-1",
+              "type": "single_chord",
+              "chords": ["Am"],
+              "repetitions": 10,
+              "minAccuracy": 0.5
+            }
+          ]
+        },
+        {
+          "id": "lesson-1-3",
+          "title": "Acorde D Maior",
+          "description": "3 dedos em 3 cordas — toque apenas as 4 cordas mais finas.",
+          "exercises": [
+            {
+              "id": "ex-1-3-1",
+              "type": "single_chord",
+              "chords": ["D"],
+              "repetitions": 10,
+              "minAccuracy": 0.6
+            }
+          ]
+        },
+        {
+          "id": "lesson-1-4",
+          "title": "Acorde G Maior",
+          "description": "Dedos espalhados pelo braço — exige mais alongamento.",
+          "exercises": [
+            {
+              "id": "ex-1-4-1",
+              "type": "single_chord",
+              "chords": ["G"],
+              "repetitions": 10,
+              "minAccuracy": 0.6
+            }
+          ]
+        },
+        {
+          "id": "lesson-1-5",
+          "title": "Acorde C Maior",
+          "description": "O acorde mais completo — 3 dedos em casas diferentes.",
+          "exercises": [
+            {
+              "id": "ex-1-5-1",
+              "type": "single_chord",
+              "chords": ["C"],
+              "repetitions": 10,
+              "minAccuracy": 0.7
+            }
+          ]
+        },
+        {
+          "id": "lesson-1-6",
+          "title": "Revisão de Acordes",
+          "description": "Acordes aleatórios para fixação.",
+          "exercises": [
+            {
+              "id": "ex-1-6-1",
+              "type": "single_chord",
+              "chords": ["Em", "Am", "D", "G", "C"],
+              "repetitions": 20,
+              "minAccuracy": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod-2",
+      "title": "Troca de Acordes",
+      "description": "Pratique a transição suave entre acordes.",
+      "icon": "🔄",
+      "lessons": [
+        {
+          "id": "lesson-2-1",
+          "title": "Em → Am",
+          "description": "A troca mais fácil — acordes vizinhos.",
+          "exercises": [
+            {
+              "id": "ex-2-1-1",
+              "type": "chord_switch",
+              "chords": ["Em", "Am", "Em", "Am", "Em", "Am", "Em", "Am"],
+              "repetitions": 8,
+              "minAccuracy": 0.6
+            }
+          ]
+        },
+        {
+          "id": "lesson-2-2",
+          "title": "G → D",
+          "description": "Troque entre G e D com fluidez.",
+          "exercises": [
+            {
+              "id": "ex-2-2-1",
+              "type": "chord_switch",
+              "chords": ["G", "D", "G", "D", "G", "D", "G", "D"],
+              "repetitions": 8,
+              "minAccuracy": 0.7
+            }
+          ]
+        },
+        {
+          "id": "lesson-2-3",
+          "title": "C → G",
+          "description": "Troque entre C e G com fluidez.",
+          "exercises": [
+            {
+              "id": "ex-2-3-1",
+              "type": "chord_switch",
+              "chords": ["C", "G", "C", "G", "C", "G", "C", "G"],
+              "repetitions": 8,
+              "minAccuracy": 0.7
+            }
+          ]
+        },
+        {
+          "id": "lesson-2-4",
+          "title": "Trocas Mistas",
+          "description": "Trocas aleatórias entre todos os acordes.",
+          "exercises": [
+            {
+              "id": "ex-2-4-1",
+              "type": "chord_switch",
+              "chords": ["Em", "Am", "D", "G", "C", "Em", "G", "Am", "D", "C", "Em", "Am", "G", "D", "C", "Em"],
+              "repetitions": 16,
+              "minAccuracy": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod-3",
+      "title": "Progressões Musicais",
+      "description": "Domine as progressões mais usadas no rock e pop.",
+      "icon": "🎶",
+      "lessons": [
+        {
+          "id": "lesson-3-1",
+          "title": "C – G – Am – F",
+          "description": "A progressão mais popular da música pop.",
+          "exercises": [
+            {
+              "id": "ex-3-1-1",
+              "type": "progression",
+              "chords": ["C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "F"],
+              "repetitions": 16,
+              "minAccuracy": 0.7,
+              "bpm": 70
+            }
+          ]
+        },
+        {
+          "id": "lesson-3-2",
+          "title": "G – D – Em – C",
+          "description": "Progressão clássica do rock.",
+          "exercises": [
+            {
+              "id": "ex-3-2-1",
+              "type": "progression",
+              "chords": ["G", "D", "Em", "C", "G", "D", "Em", "C", "G", "D", "Em", "C", "G", "D", "Em", "C"],
+              "repetitions": 16,
+              "minAccuracy": 0.7,
+              "bpm": 70
+            }
+          ]
+        },
+        {
+          "id": "lesson-3-3",
+          "title": "Am – F – C – G",
+          "description": "Progressão versátil usada em centenas de hits.",
+          "exercises": [
+            {
+              "id": "ex-3-3-1",
+              "type": "progression",
+              "chords": ["Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G"],
+              "repetitions": 16,
+              "minAccuracy": 0.7,
+              "bpm": 70
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod-4",
+      "title": "Aplicação em Músicas",
+      "description": "Toque músicas reais do início ao fim.",
+      "icon": "🎸",
+      "lessons": [
+        {
+          "id": "lesson-4-1",
+          "title": "Knockin' on Heaven's Door",
+          "description": "Bob Dylan / Guns N' Roses — 4 acordes simples.",
+          "exercises": [
+            {
+              "id": "ex-4-1-1",
+              "type": "song",
+              "chords": ["G", "D", "Am", "G", "D", "C"],
+              "repetitions": 12,
+              "minAccuracy": 0.6,
+              "bpm": 68
+            }
+          ]
+        },
+        {
+          "id": "lesson-4-2",
+          "title": "Let It Be",
+          "description": "The Beatles — progressão icônica.",
+          "exercises": [
+            {
+              "id": "ex-4-2-1",
+              "type": "song",
+              "chords": ["C", "G", "Am", "F", "C", "G", "F", "C"],
+              "repetitions": 16,
+              "minAccuracy": 0.6,
+              "bpm": 72
+            }
+          ]
+        },
+        {
+          "id": "lesson-4-3",
+          "title": "Wonderwall",
+          "description": "Oasis — acordes simplificados.",
+          "exercises": [
+            {
+              "id": "ex-4-3-1",
+              "type": "song",
+              "chords": ["Em", "G", "D", "Am", "Em", "G", "D", "Am"],
+              "repetitions": 16,
+              "minAccuracy": 0.6,
+              "bpm": 87
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "id": "song-knockin",
+      "title": "Knockin' on Heaven's Door",
+      "artist": "Bob Dylan",
+      "bpm": 68,
+      "sections": [
+        { "lyric": "Mama, take this badge off of me", "chord": "G", "beats": 4 },
+        { "lyric": "", "chord": "D", "beats": 4 },
+        { "lyric": "I can't use it anymore", "chord": "Am", "beats": 4 },
+        { "lyric": "", "chord": "Am", "beats": 4 },
+        { "lyric": "It's gettin' dark, too dark to see", "chord": "G", "beats": 4 },
+        { "lyric": "", "chord": "D", "beats": 4 },
+        { "lyric": "I feel I'm knockin' on heaven's door", "chord": "C", "beats": 4 },
+        { "lyric": "", "chord": "C", "beats": 4 },
+        { "lyric": "Knock, knock, knockin' on heaven's door", "chord": "G", "beats": 4 },
+        { "lyric": "", "chord": "D", "beats": 4 },
+        { "lyric": "Knock, knock, knockin' on heaven's door", "chord": "Am", "beats": 4 },
+        { "lyric": "", "chord": "Am", "beats": 4 }
+      ]
+    },
+    {
+      "id": "song-let-it-be",
+      "title": "Let It Be",
+      "artist": "The Beatles",
+      "bpm": 72,
+      "sections": [
+        { "lyric": "When I find myself in times of trouble", "chord": "C", "beats": 4 },
+        { "lyric": "Mother Mary comes to me", "chord": "G", "beats": 4 },
+        { "lyric": "Speaking words of wisdom", "chord": "Am", "beats": 4 },
+        { "lyric": "Let it be", "chord": "F", "beats": 4 },
+        { "lyric": "And in my hour of darkness", "chord": "C", "beats": 4 },
+        { "lyric": "She is standing right in front of me", "chord": "G", "beats": 4 },
+        { "lyric": "Speaking words of wisdom", "chord": "F", "beats": 4 },
+        { "lyric": "Let it be", "chord": "C", "beats": 4 },
+        { "lyric": "Let it be, let it be", "chord": "Am", "beats": 4 },
+        { "lyric": "Let it be, let it be", "chord": "G", "beats": 4 },
+        { "lyric": "Whisper words of wisdom", "chord": "F", "beats": 4 },
+        { "lyric": "Let it be", "chord": "C", "beats": 4 },
+        { "lyric": "Let it be, let it be", "chord": "Am", "beats": 4 },
+        { "lyric": "Let it be, let it be", "chord": "G", "beats": 4 },
+        { "lyric": "Whisper words of wisdom", "chord": "F", "beats": 4 },
+        { "lyric": "Let it be", "chord": "C", "beats": 4 }
+      ]
+    },
+    {
+      "id": "song-wonderwall",
+      "title": "Wonderwall",
+      "artist": "Oasis",
+      "bpm": 87,
+      "sections": [
+        { "lyric": "Today is gonna be the day", "chord": "Em", "beats": 4 },
+        { "lyric": "That they're gonna throw it back to you", "chord": "G", "beats": 4 },
+        { "lyric": "By now you should've somehow", "chord": "D", "beats": 4 },
+        { "lyric": "Realized what you gotta do", "chord": "Am", "beats": 4 },
+        { "lyric": "I don't believe that anybody", "chord": "Em", "beats": 4 },
+        { "lyric": "Feels the way I do", "chord": "G", "beats": 4 },
+        { "lyric": "About you now", "chord": "D", "beats": 4 },
+        { "lyric": "", "chord": "Am", "beats": 4 },
+        { "lyric": "And all the roads we have to walk", "chord": "Em", "beats": 4 },
+        { "lyric": "Are winding", "chord": "G", "beats": 4 },
+        { "lyric": "And all the lights that lead us there", "chord": "D", "beats": 4 },
+        { "lyric": "Are blinding", "chord": "Am", "beats": 4 },
+        { "lyric": "There are many things that I would", "chord": "Em", "beats": 4 },
+        { "lyric": "Like to say to you", "chord": "G", "beats": 4 },
+        { "lyric": "But I don't know how", "chord": "D", "beats": 4 },
+        { "lyric": "", "chord": "Am", "beats": 4 }
+      ]
+    }
+  ]
+}

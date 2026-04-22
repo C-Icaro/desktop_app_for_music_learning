@@ -1,0 +1,21 @@
+appId: com.guitarra.app
+productName: Guitarra
+directories:
+  output: release
+files:
+  - dist
+  - dist-electron
+  - backend/**/*
+linux:
+  target:
+    - AppImage
+  category: Education
+win:
+  target:
+    - nsis
+mac:
+  target:
+    - dmg
+extraResources:
+  - from: backend
+    to: backend
